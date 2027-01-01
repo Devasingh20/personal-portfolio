@@ -28,6 +28,8 @@ A responsive, single-page portfolio website built with **React**, **Vite** and *
 - **Responsive layout** with a mobile menu
 - **Dark theme** with glassmorphism cards, glow effects and animations
 
+<img src="devasingh20-personal-portfolio-diagram.png" alt="Homepage" width="700">
+
 ## Tech Stack
 
 | Purpose | Technology |
