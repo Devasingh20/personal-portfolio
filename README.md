@@ -58,19 +58,18 @@ git --version
 
 ### 2. Get the code
 
-Replace `<repository-name>` with the name of this repository.
 
 **Option A: Clone (first-time download)**
 
 ```bash
-git clone https://github.com/Devasingh20/<repository-name>.git
+git clone https://github.com/Devasingh20/personal-portfolio.git
 cd <repository-name>
 ```
 
 **Option B: Pull (you already cloned it and want the latest changes)**
 
 ```bash
-cd <repository-name>
+cd personal-portfolio
 git pull
 ```
 
