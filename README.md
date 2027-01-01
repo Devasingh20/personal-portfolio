@@ -63,7 +63,7 @@ git --version
 
 ```bash
 git clone https://github.com/Devasingh20/personal-portfolio.git
-cd <repository-name>
+cd personal-portfolio
 ```
 
 **Option B: Pull (you already cloned it and want the latest changes)**
